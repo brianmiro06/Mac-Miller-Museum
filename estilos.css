@@ -1,0 +1,577 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #20202A;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Encabezado */
+header {    
+    background-color: #20202A;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #49404C;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+
+    /* Mantener el encabezado visible */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Nombre del museo */
+header h1 {
+    color: #F4A9C5;
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Menu de navegacion */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+/* Enlaces */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Efecto al pasar el mouse */
+nav a:hover {
+    color: #F4A9C5;
+}
+
+/* Seccion principal */
+.principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 60px 40px;
+    gap: 40px;
+
+    background-color: #292630;
+
+    border: 1px solid #49404C;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Contenido de texto */
+.contenido {
+    width: 50%;
+}
+
+/* Titulo principal */
+.contenido h2 {
+    color: white;
+    font-size: 45px;
+}
+
+/* Descripcion */
+.contenido p {
+    color: #D1CBD0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Imagen */
+.imagen {
+    width: 50%;
+}
+
+.imagen img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Boton */
+.boton {
+    display: inline-block;
+
+    background-color: #F4A9C5;
+    color: #20202A;
+
+    padding: 12px 20px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: white;
+}
+
+/* Seccion de exposiciones */
+.exposiciones {
+    padding: 40px;
+    background-color: #20202A;
+    text-align: center;
+}
+
+/* Titulo de exposiciones */
+.exposiciones h2 {
+    color: white;
+    font-size: 35px;
+}
+
+/* Descripcion */
+.descripcion {
+    color: #D1CBD0;
+    font-size: 18px;
+}
+
+/* Contenedor de los albumes */
+.contenedor-albumes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto 0;
+    max-width: 1100px;
+}
+
+/* Tarjetas de albumes */
+.album {
+    background-color: #292630;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Imagenes de albumes */
+.album img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Nombre del album */
+.album h3 {
+    color: #F4A9C5;
+    font-size: 23px;
+}
+
+/* Descripcion del album */
+.album p {
+    color: white;
+    line-height: 1.5;
+}
+
+/* Enlaces de las galerias */
+.album a {
+    display: inline-block;
+    color: #F4A9C5;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* Efecto al pasar el mouse */
+.album a:hover {
+    color: white;
+}
+
+
+/* Introduccion de la galeria */
+.galeria-intro {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #292630;
+    border: 1px solid #49404C;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.galeria-intro h2 {
+    color: #F4A9C5;
+    font-size: 40px;
+}
+
+.galeria-intro p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.galeria-intro .fecha {
+    color: #F4A9C5;
+    font-weight: bold;
+}
+
+/* Contenido de la galeria */
+.galeria-contenido {
+    padding: 50px 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.pieza {
+    background-color: #292630;
+    width: 500px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.pieza h3 {
+    color: #F4A9C5;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.pieza img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.pieza p {
+    color: #D1CBD0;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+/* Enlace para regresar */
+.regresar {
+    text-align: center;
+    padding: 50px;
+}
+
+.regresar a {
+    color: #F4A9C5;
+    text-decoration: none;
+}
+
+.regresar a:hover {
+    color: white;
+}
+
+
+/* Secciones de informacion */
+.informacion {
+    padding: 50px 40px;
+    background-color: #292630;
+    text-align: center;
+    max-width: 1100px;
+    margin: 50px auto;
+    border-radius: 15px;
+    border: 1px solid #49404C;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.informacion h2 {
+    color: #F4A9C5;
+    font-size: 35px;
+    margin-top: 0;
+}
+
+.informacion p {
+    color: white;
+    font-size: 18px;
+}
+
+/* Tabla de horarios */
+.informacion table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 60%;
+    color: white;
+}
+
+.informacion th,
+.informacion td {
+    border: 1px solid #F4A9C5;
+    padding: 15px;
+}
+
+.informacion th {
+    background-color: #F4A9C5;
+    color: #20202A;
+}
+
+
+/* Datos de ubicacion */
+.datos-ubicacion {
+    background-color: #20202A;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.datos-ubicacion h3 {
+    color: #F4A9C5;
+    font-size: 24px;
+}
+
+.datos-ubicacion p {
+    color: white;
+    line-height: 1.8;
+}
+
+.datos-ubicacion a {
+    display: inline-block;
+    color: #20202A;
+    background-color: #F4A9C5;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.datos-ubicacion a:hover {
+    background-color: white;
+}
+
+
+/* Contenedor de entradas */
+.contenedor-entradas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+/* Tarjetas de entradas */
+.entrada {
+    background-color: #20202A;
+    width: 25%;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.entrada h3 {
+    color: #F4A9C5;
+    font-size: 22px;
+}
+
+.entrada .precio {
+    color: #F4A9C5;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.entrada p {
+    color: white;
+    line-height: 1.5;
+}
+
+
+/* Contenedor de contacto */
+.contenedor-contacto {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+/* Datos de contacto */
+.datos-contacto {
+    background-color: #20202A;
+    width: 30%;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.datos-contacto h3 {
+    color: #F4A9C5;
+    font-size: 22px;
+}
+
+.datos-contacto p {
+    color: white;
+    line-height: 1.6;
+}
+
+/* Formulario */
+.formulario-contacto {
+    background-color: #20202A;
+    width: 40%;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.formulario-contacto h3 {
+    color: #F4A9C5;
+    font-size: 22px;
+}
+
+.formulario-contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-contacto label {
+    color: white;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 12px;
+    border: 1px solid #F4A9C5;
+    border-radius: 5px;
+    background-color: #292630;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.formulario-contacto button {
+    background-color: #F4A9C5;
+    color: #20202A;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+    background-color: white;
+}
+
+/* Pie de pagina */
+.footer {
+    background-color: #17171F;
+    padding: 12px 20px;
+    text-align: center;
+}
+
+.footer p {
+    color: #D1CBD0;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* Estilos para la lista de creditos */
+.datos-ubicacion ul {
+    color: white;
+    line-height: 1.8;
+    text-align: left;
+    padding-left: 25px;
+}
+
+.datos-ubicacion li {
+    margin-bottom: 8px;
+}
+
+
+/* Adaptacion para celulares */
+@media (max-width: 768px) {
+
+    /* Encabezado para celulares */
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 10px;
+        gap: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        width: 100%;
+        gap: 10px 5px;
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    /* Presentacion principal */
+    .principal {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+
+    .contenido,
+    .imagen {
+        width: 100%;
+    }
+
+    .contenido h2 {
+        font-size: 32px;
+    }
+
+    /* Exposiciones */
+    .exposiciones {
+        padding: 40px 20px;
+    }
+
+    .album {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Galerias */
+    .galeria-intro {
+        padding: 40px 20px;
+    }
+
+    .galeria-contenido {
+        padding: 30px 20px;
+    }
+
+    .pieza {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Informacion y entradas */
+    .informacion {
+    margin: 25px 15px;
+    padding: 35px 20px;
+    }
+
+    .informacion table {
+        width: 100%;
+    }
+
+    .entrada {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Contacto */
+    .datos-contacto,
+    .formulario-contacto {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
